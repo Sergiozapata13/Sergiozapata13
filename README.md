@@ -23,9 +23,9 @@ I design digital hardware and prove that it works: RTL, UVM verification, FPGA a
 
 ## Selected projects
 
-### Async FIFO verified with UVM *(code coverage in progress)*
+### Async FIFO verified with UVM
 
-A dual-clock FIFO with Gray-code pointers, designed from scratch and verified with a full UVM environment: two agents, a reference model, a scoreboard and 15 SystemVerilog assertions. I injected 8 bugs on purpose to test the testbench itself. One of them slipped past the basic testbench in 10 of 15 runs; an assertion caught it in all 15.
+A dual-clock FIFO with Gray-code pointers, designed from scratch and verified with a full UVM environment: two agents, a reference model, a scoreboard and 15 SystemVerilog assertions. I injected 8 bugs on purpose to test the testbench itself. One of them slipped past the basic testbench in 10 of 15 runs; an assertion caught it in all 15. Closed with RTL code coverage (100% statement; every gap explained) and a second simulator: 15/15 runs and 6/6 cover properties on Cadence Xcelium.
 
 ### RVV-lite vector coprocessor (thesis)
 
@@ -55,7 +55,7 @@ PicoRV32 plus my thesis coprocessor, taken to layout with OpenROAD on the SkyWat
 
 | Area | Tools and topics |
 | --- | --- |
-| **Verification** | SystemVerilog, UVM 1.2, SVA, functional coverage, scoreboards, Vivado xsim, Verilator, Riviera-PRO |
+| **Verification** | SystemVerilog, UVM 1.2, SVA, functional coverage, scoreboards, Cadence Xcelium, Vivado xsim, Verilator, Riviera-PRO |
 | **Digital design** | Verilog, RISC-V, pipelining, clock domain crossing, Vivado, Artix-7, timing closure |
 | **Physical design** | OpenROAD, Yosys, KLayout, Sky130, Synopsys DC and ICC2 |
 | **PCB and analog** | KiCad, LTspice, ngspice, impedance matching, power distribution, EMI fundamentals |
