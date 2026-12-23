@@ -46,7 +46,7 @@ PicoRV32 plus my thesis coprocessor, taken to layout with OpenROAD on the SkyWat
 - **[4-bit ALU at transistor level](https://github.com/Sergiozapata13/alu4bit-sky130)** (Sky130, ngspice): 8 operations, characterized across process corners, voltage and temperature. A separate Wallace-tree multiplier cut delay by 14.6% and power by 24.7% compared with the array version.
 - **RISC-V emulators in [x86-64 assembly](https://github.com/Sergiozapata13/emulador-riscv-x86) and [C](https://github.com/Sergiozapata13/emulador-riscv-c)**: checked against each other over 18,972 identical instructions.
 - **SystemVerilog verification**: [IEEE-754 floating-point unit](https://github.com/Sergiozapata13/fpu-ieee754) (213/213 tests pass) and [8088 register bank](https://github.com/Sergiozapata13/reg-bank-8088).
-- **STM32 USB + RF board** (KiCad): multilayer design with an nRF24L01+ radio and discrete impedance matching. Schematic and layout complete and DRC-checked; not fabricated.
+- **STM32 USB + RF board** (KiCad): 2-layer design with an nRF24L01+ radio and discrete impedance matching. Schematic and layout complete and DRC-checked; not fabricated.
 - **RTL to GDSII with Synopsys tools** (coursework, SAED 90 nm): a register-bank execution unit and a Micro8088.
 
 ---
